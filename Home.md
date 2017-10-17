@@ -2,6 +2,8 @@
 
 - Requirements 
 
+- [Installation](https://github.com/FrintonMap/FrintonMap/wiki/Installation)
+
 Safari or Chrome Browser on IOS or Android Device (For on the GO)
 
 PC or Laptop with a web browser (For at home)
